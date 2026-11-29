@@ -1,0 +1,5304 @@
+{
+  "current_git_head": "4e3790ead57e74301c2428e47e6c3f0d6348f7cd",
+  "runtime_versions": {
+    "python": "3.12.4",
+    "rdflib": "7.1.4"
+  },
+  "runtime_inputs": {
+    "evaluation_sha256": "1d6a6afc9a13981be5c33ca546a1fcb9c654363981c95698f31a8654a7e88e9d",
+    "validation_sha256": "f94a5e8a892643305cec7677c079252971eed978c82091ccd1a59bd1c7e1e014",
+    "calibration_queries_sha256": "dd8f188d0f4ecca7cd4ca7b56f3a4d6d59121f0a3dc2e8ff71b8c25257d18b82",
+    "stopwords_sha256": "a42f19f5ca6179e43b78c6e730fc10ad190e4c7a1908b8c2833f59233ec7173f",
+    "corpus_pos_and_stopwords_sha256": "a481a9c44c4936870bc5c5242967047d4cad98e683dffe2ccebafde4bbb35c48",
+    "alias_vocabulary_comparison": {
+      "data/ontology/aliases-id-local.tsv": {
+        "sha256": "5edcf67cb0a9333e11f9a29b8da0cedf260219b760723392747d6cbbfdaff9ed",
+        "recreates_topics": true
+      },
+      "data/ontology/aliases-id.tsv": {
+        "sha256": "d0dbb64486627390ff0f462ef4a242aa0d3fd79e7e50ececbba0cc53ffb4f6d4",
+        "recreates_topics": false
+      }
+    },
+    "document_count": 100
+  },
+  "saved_report_inputs": {
+    "validation": {
+      "queries": {
+        "path": "data/evaluation/validation-queries.tsv",
+        "sha256": "5d37c869a80aec13039bef68fb5a75e02028389c0075d97584e22e2fc6c74ec9"
+      },
+      "qrels": {
+        "path": "data/evaluation/validation-qrels.json",
+        "sha256": "dd9e5a5c0b7a682e1db34d086d6b68d6ba325e97e7924b7aa2f5264087ae71f3"
+      },
+      "index": {
+        "path": "data/processed/semantic-index.ttl",
+        "sha256": "0660e98fbf9dae6135bf092e0a4424b2adae5ec1e38f7477823f5241a18d36d8"
+      },
+      "keyword_index": {
+        "path": "data/processed/keyword-index.sqlite3",
+        "sha256": "0ed3d08719931d415d14892409afb8337402dc9409a34e2c86f1148ee422259e"
+      },
+      "calibration": {
+        "path": "data/processed/score-calibration.json",
+        "sha256": "7ca0beee52f987b757bc491d629860e20c3828639376bd734f0bd1f6dbb7acc9"
+      },
+      "ontology": {
+        "path": "/app/data/ontology/CSO.3.5.nt",
+        "sha256": "95dd78e0263bc30e96d32ecb61f0e1609ee93c9b04d068de169b1cf1774f1201"
+      },
+      "processed_dir": "data/processed"
+    },
+    "evaluation": {
+      "queries": {
+        "path": "data/evaluation/dataset-queries.tsv",
+        "sha256": "ff7aec045c49b78ed38991c41d08bd08d4b7aad1cfb88020f86f18a915004a03"
+      },
+      "qrels": {
+        "path": "data/evaluation/dataset-qrels.json",
+        "sha256": "1a15a588bad64b61040cf6d56936f982cd7f216119847961dab7fd4214a9630d"
+      },
+      "index": {
+        "path": "data/processed/semantic-index.ttl",
+        "sha256": "22c355c25d35fe22227e3dcf8a0190ac0bee7ecbc10672c86d2f7926efb62239"
+      },
+      "keyword_index": {
+        "path": "data/processed/keyword-index.sqlite3",
+        "sha256": "0ed3d08719931d415d14892409afb8337402dc9409a34e2c86f1148ee422259e"
+      },
+      "calibration": {
+        "path": "data/processed/score-calibration.json",
+        "sha256": "a87cfa2d26bd4c1080093b2c72bc0a4e18d86e4f9ea8cef5c93987040fe183e2"
+      },
+      "ontology": {
+        "path": "/app/data/ontology/CSO.3.5.nt",
+        "sha256": "95dd78e0263bc30e96d32ecb61f0e1609ee93c9b04d068de169b1cf1774f1201"
+      },
+      "processed_dir": "data/processed"
+    }
+  },
+  "source_hashes": {
+    "src/association_rules.py": "aa7bc31b31d26c7ddf56aabcbe42e999c4ddeab583d97e12ec4a57a4d0a95f06",
+    "src/evaluate.py": "df429f724ecdc37154c61df239a80a277a621ecd22116c96de3cd30a7ab1db28",
+    "src/keyword_index.py": "c19bee6cc5d84e8fa39f3b24a31099fd21c8e80a9f2ca46b8a9eb3fade82d6a4",
+    "src/ontology_expansion.py": "19007fa710f57b8a446ebeb3427e74f6bf882cd394d028a210dc50ebe4e6c4f7",
+    "src/preprocess.py": "d192489be85b8d49bfb0045197f391027307d612d1627cf89c1baf44d5b92322",
+    "src/retrieve.py": "2ffad38678257c1311d5d0b2092afec5c2eb3f60ddf8257a65e0dbef333869d4",
+    "src/semantic_index.py": "6cd4896470feb81b78c3d7be22294e8d9acd42a6e055b98c0c2908b70d42f398"
+  },
+  "normalized_query_overlap": {
+    "CD": [],
+    "CV": [],
+    "VD": []
+  },
+  "validation_test_qrel_overlap": {
+    "V01": {
+      "D01": {
+        "intersection": 12,
+        "union": 17
+      },
+      "D02": {
+        "intersection": 14,
+        "union": 14
+      },
+      "D03": {
+        "intersection": 1,
+        "union": 26
+      },
+      "D04": {
+        "intersection": 0,
+        "union": 26
+      },
+      "D05": {
+        "intersection": 0,
+        "union": 33
+      },
+      "D06": {
+        "intersection": 0,
+        "union": 27
+      },
+      "D07": {
+        "intersection": 0,
+        "union": 24
+      },
+      "D08": {
+        "intersection": 0,
+        "union": 31
+      },
+      "D09": {
+        "intersection": 0,
+        "union": 30
+      },
+      "D10": {
+        "intersection": 0,
+        "union": 25
+      }
+    },
+    "V02": {
+      "D01": {
+        "intersection": 0,
+        "union": 37
+      },
+      "D02": {
+        "intersection": 0,
+        "union": 36
+      },
+      "D03": {
+        "intersection": 0,
+        "union": 35
+      },
+      "D04": {
+        "intersection": 0,
+        "union": 34
+      },
+      "D05": {
+        "intersection": 0,
+        "union": 41
+      },
+      "D06": {
+        "intersection": 0,
+        "union": 35
+      },
+      "D07": {
+        "intersection": 3,
+        "union": 29
+      },
+      "D08": {
+        "intersection": 17,
+        "union": 22
+      },
+      "D09": {
+        "intersection": 5,
+        "union": 33
+      },
+      "D10": {
+        "intersection": 0,
+        "union": 33
+      }
+    },
+    "V03": {
+      "D01": {
+        "intersection": 0,
+        "union": 32
+      },
+      "D02": {
+        "intersection": 0,
+        "union": 31
+      },
+      "D03": {
+        "intersection": 0,
+        "union": 30
+      },
+      "D04": {
+        "intersection": 0,
+        "union": 29
+      },
+      "D05": {
+        "intersection": 0,
+        "union": 36
+      },
+      "D06": {
+        "intersection": 0,
+        "union": 30
+      },
+      "D07": {
+        "intersection": 8,
+        "union": 19
+      },
+      "D08": {
+        "intersection": 0,
+        "union": 34
+      },
+      "D09": {
+        "intersection": 16,
+        "union": 17
+      },
+      "D10": {
+        "intersection": 0,
+        "union": 28
+      }
+    },
+    "V04": {
+      "D01": {
+        "intersection": 0,
+        "union": 34
+      },
+      "D02": {
+        "intersection": 0,
+        "union": 33
+      },
+      "D03": {
+        "intersection": 0,
+        "union": 32
+      },
+      "D04": {
+        "intersection": 12,
+        "union": 19
+      },
+      "D05": {
+        "intersection": 19,
+        "union": 19
+      },
+      "D06": {
+        "intersection": 0,
+        "union": 32
+      },
+      "D07": {
+        "intersection": 1,
+        "union": 28
+      },
+      "D08": {
+        "intersection": 0,
+        "union": 36
+      },
+      "D09": {
+        "intersection": 0,
+        "union": 35
+      },
+      "D10": {
+        "intersection": 0,
+        "union": 30
+      }
+    },
+    "V05": {
+      "D01": {
+        "intersection": 0,
+        "union": 28
+      },
+      "D02": {
+        "intersection": 0,
+        "union": 27
+      },
+      "D03": {
+        "intersection": 1,
+        "union": 25
+      },
+      "D04": {
+        "intersection": 0,
+        "union": 25
+      },
+      "D05": {
+        "intersection": 0,
+        "union": 32
+      },
+      "D06": {
+        "intersection": 13,
+        "union": 13
+      },
+      "D07": {
+        "intersection": 0,
+        "union": 23
+      },
+      "D08": {
+        "intersection": 0,
+        "union": 30
+      },
+      "D09": {
+        "intersection": 0,
+        "union": 29
+      },
+      "D10": {
+        "intersection": 2,
+        "union": 22
+      }
+    },
+    "V06": {
+      "D01": {
+        "intersection": 3,
+        "union": 34
+      },
+      "D02": {
+        "intersection": 1,
+        "union": 35
+      },
+      "D03": {
+        "intersection": 13,
+        "union": 22
+      },
+      "D04": {
+        "intersection": 0,
+        "union": 34
+      },
+      "D05": {
+        "intersection": 0,
+        "union": 41
+      },
+      "D06": {
+        "intersection": 1,
+        "union": 34
+      },
+      "D07": {
+        "intersection": 1,
+        "union": 31
+      },
+      "D08": {
+        "intersection": 0,
+        "union": 39
+      },
+      "D09": {
+        "intersection": 0,
+        "union": 38
+      },
+      "D10": {
+        "intersection": 9,
+        "union": 24
+      }
+    }
+  },
+  "input_hashes": {
+    "index": {
+      "validation": "0660e98fbf9dae6135bf092e0a4424b2adae5ec1e38f7477823f5241a18d36d8",
+      "evaluation": "22c355c25d35fe22227e3dcf8a0190ac0bee7ecbc10672c86d2f7926efb62239"
+    },
+    "keyword_index": {
+      "validation": "0ed3d08719931d415d14892409afb8337402dc9409a34e2c86f1148ee422259e",
+      "evaluation": "0ed3d08719931d415d14892409afb8337402dc9409a34e2c86f1148ee422259e"
+    },
+    "calibration": {
+      "validation": "7ca0beee52f987b757bc491d629860e20c3828639376bd734f0bd1f6dbb7acc9",
+      "evaluation": "a87cfa2d26bd4c1080093b2c72bc0a4e18d86e4f9ea8cef5c93987040fe183e2"
+    },
+    "ontology": {
+      "validation": "95dd78e0263bc30e96d32ecb61f0e1609ee93c9b04d068de169b1cf1774f1201",
+      "evaluation": "95dd78e0263bc30e96d32ecb61f0e1609ee93c9b04d068de169b1cf1774f1201"
+    }
+  },
+  "qrels": {
+    "D01": 15,
+    "D02": 14,
+    "D03": 13,
+    "D04": 12,
+    "D05": 19,
+    "D06": 13,
+    "D07": 10,
+    "D08": 17,
+    "D09": 16,
+    "D10": 11,
+    "V01": 14,
+    "V02": 22,
+    "V03": 17,
+    "V04": 19,
+    "V05": 13,
+    "V06": 22
+  },
+  "coverage": {
+    "C01": {
+      "query": "machine learning",
+      "tokens": [
+        "machine",
+        "learning"
+      ],
+      "indexed_tokens": [
+        "learning",
+        "machine"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/machine-learning",
+        "https://cso.kmi.open.ac.uk/topics/machine_learning"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/machine-learning",
+        "https://cso.kmi.open.ac.uk/topics/machine_learning"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 65,
+          "absent": 35,
+          "zero_candidates": 0,
+          "zero_fraction": 0.35
+        },
+        "semantic": {
+          "candidates": 39,
+          "absent": 61,
+          "zero_candidates": 0,
+          "zero_fraction": 0.61
+        }
+      }
+    },
+    "C02": {
+      "query": "natural language processing",
+      "tokens": [
+        "natural",
+        "language",
+        "processing"
+      ],
+      "indexed_tokens": [
+        "language",
+        "natural",
+        "processing"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/natural_language_processing"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/natural_language_processing"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 78,
+          "absent": 22,
+          "zero_candidates": 0,
+          "zero_fraction": 0.21999999999999997
+        },
+        "semantic": {
+          "candidates": 18,
+          "absent": 82,
+          "zero_candidates": 0,
+          "zero_fraction": 0.8200000000000001
+        }
+      }
+    },
+    "C03": {
+      "query": "data mining",
+      "tokens": [
+        "data",
+        "mining"
+      ],
+      "indexed_tokens": [
+        "data",
+        "mining"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/data_mining"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/data_mining"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 64,
+          "zero_fraction": 0.64
+        },
+        "semantic": {
+          "candidates": 30,
+          "absent": 70,
+          "zero_candidates": 0,
+          "zero_fraction": 0.7
+        }
+      }
+    },
+    "C04": {
+      "query": "computer vision",
+      "tokens": [
+        "computer",
+        "vision"
+      ],
+      "indexed_tokens": [
+        "computer",
+        "vision"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/computer_vision"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/computer_vision"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 57,
+          "absent": 43,
+          "zero_candidates": 0,
+          "zero_fraction": 0.43000000000000005
+        },
+        "semantic": {
+          "candidates": 1,
+          "absent": 99,
+          "zero_candidates": 0,
+          "zero_fraction": 0.99
+        }
+      }
+    },
+    "C05": {
+      "query": "artificial intelligence",
+      "tokens": [
+        "artificial",
+        "intelligence"
+      ],
+      "indexed_tokens": [
+        "artificial",
+        "intelligence"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/artificial_intelligence"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/artificial_intelligence"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 23,
+          "absent": 77,
+          "zero_candidates": 0,
+          "zero_fraction": 0.77
+        },
+        "semantic": {
+          "candidates": 31,
+          "absent": 69,
+          "zero_candidates": 0,
+          "zero_fraction": 0.69
+        }
+      }
+    },
+    "C06": {
+      "query": "deep learning",
+      "tokens": [
+        "deep",
+        "learning"
+      ],
+      "indexed_tokens": [
+        "deep",
+        "learning"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/deep_learning"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/deep_learning"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 47,
+          "absent": 53,
+          "zero_candidates": 0,
+          "zero_fraction": 0.53
+        },
+        "semantic": {
+          "candidates": 19,
+          "absent": 81,
+          "zero_candidates": 0,
+          "zero_fraction": 0.81
+        }
+      }
+    },
+    "C07": {
+      "query": "e-commerce",
+      "tokens": [
+        "commerce"
+      ],
+      "indexed_tokens": [
+        "commerce"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/b2c_e-commerce",
+        "https://cso.kmi.open.ac.uk/topics/commerce",
+        "https://cso.kmi.open.ac.uk/topics/e-commerce",
+        "https://cso.kmi.open.ac.uk/topics/m-commerce"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/b2c_e-commerce",
+        "https://cso.kmi.open.ac.uk/topics/commerce",
+        "https://cso.kmi.open.ac.uk/topics/e-commerce",
+        "https://cso.kmi.open.ac.uk/topics/m-commerce"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 44,
+          "absent": 56,
+          "zero_candidates": 0,
+          "zero_fraction": 0.56
+        },
+        "semantic": {
+          "candidates": 64,
+          "absent": 36,
+          "zero_candidates": 0,
+          "zero_fraction": 0.36
+        }
+      }
+    },
+    "C08": {
+      "query": "software engineering",
+      "tokens": [
+        "software",
+        "engineering"
+      ],
+      "indexed_tokens": [
+        "engineering",
+        "software"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/software_engineering"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/software_engineering"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 83,
+          "absent": 17,
+          "zero_candidates": 0,
+          "zero_fraction": 0.17000000000000004
+        },
+        "semantic": {
+          "candidates": 25,
+          "absent": 75,
+          "zero_candidates": 0,
+          "zero_fraction": 0.75
+        }
+      }
+    },
+    "C09": {
+      "query": "information retrieval",
+      "tokens": [
+        "information",
+        "retrieval"
+      ],
+      "indexed_tokens": [
+        "information",
+        "retrieval"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/information_retrieval"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/information_retrieval"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 70,
+          "absent": 30,
+          "zero_candidates": 0,
+          "zero_fraction": 0.30000000000000004
+        },
+        "semantic": {
+          "candidates": 7,
+          "absent": 93,
+          "zero_candidates": 0,
+          "zero_fraction": 0.9299999999999999
+        }
+      }
+    },
+    "C10": {
+      "query": "data analytics",
+      "tokens": [
+        "data",
+        "analytics"
+      ],
+      "indexed_tokens": [
+        "analytics",
+        "data"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/data_analytics"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/data_analytics"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 71,
+          "zero_fraction": 0.71
+        },
+        "semantic": {
+          "candidates": 7,
+          "absent": 93,
+          "zero_candidates": 0,
+          "zero_fraction": 0.9299999999999999
+        }
+      }
+    },
+    "C11": {
+      "query": "information systems",
+      "tokens": [
+        "information",
+        "systems"
+      ],
+      "indexed_tokens": [
+        "information",
+        "systems"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/information_systems"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/information_systems"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 72,
+          "absent": 28,
+          "zero_candidates": 0,
+          "zero_fraction": 0.28
+        },
+        "semantic": {
+          "candidates": 12,
+          "absent": 88,
+          "zero_candidates": 0,
+          "zero_fraction": 0.88
+        }
+      }
+    },
+    "C12": {
+      "query": "business process",
+      "tokens": [
+        "business",
+        "process"
+      ],
+      "indexed_tokens": [
+        "business",
+        "process"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/business_process"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/business_process"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 84,
+          "absent": 16,
+          "zero_candidates": 0,
+          "zero_fraction": 0.16000000000000003
+        },
+        "semantic": {
+          "candidates": 1,
+          "absent": 99,
+          "zero_candidates": 0,
+          "zero_fraction": 0.99
+        }
+      }
+    },
+    "C13": {
+      "query": "cloud computing",
+      "tokens": [
+        "cloud",
+        "computing"
+      ],
+      "indexed_tokens": [
+        "cloud",
+        "computing"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/cloud_computing"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/cloud_computing"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 44,
+          "absent": 56,
+          "zero_candidates": 0,
+          "zero_fraction": 0.56
+        },
+        "semantic": {
+          "candidates": 1,
+          "absent": 99,
+          "zero_candidates": 0,
+          "zero_fraction": 0.99
+        }
+      }
+    },
+    "C14": {
+      "query": "keamanan informasi",
+      "tokens": [
+        "keamanan",
+        "informasi"
+      ],
+      "indexed_tokens": [
+        "informasi",
+        "keamanan"
+      ],
+      "matched_topics": [],
+      "indexed_topics": [],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 39,
+          "zero_fraction": 0.39
+        },
+        "semantic": {
+          "candidates": 0,
+          "absent": 100,
+          "zero_candidates": 0,
+          "zero_fraction": 1.0
+        }
+      }
+    },
+    "V01": {
+      "query": "sentiment analysis",
+      "tokens": [
+        "sentiment",
+        "analysis"
+      ],
+      "indexed_tokens": [
+        "analysis",
+        "sentiment"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/sentiment_analysis"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/sentiment_analysis"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 53,
+          "absent": 47,
+          "zero_candidates": 0,
+          "zero_fraction": 0.47
+        },
+        "semantic": {
+          "candidates": 22,
+          "absent": 78,
+          "zero_candidates": 0,
+          "zero_fraction": 0.78
+        }
+      }
+    },
+    "V02": {
+      "query": "search engine optimization",
+      "tokens": [
+        "search",
+        "engine",
+        "optimization"
+      ],
+      "indexed_tokens": [
+        "engine",
+        "optimization",
+        "search"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/optimization",
+        "https://cso.kmi.open.ac.uk/topics/search_engine"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/optimization",
+        "https://cso.kmi.open.ac.uk/topics/search_engine"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 48,
+          "absent": 52,
+          "zero_candidates": 0,
+          "zero_fraction": 0.52
+        },
+        "semantic": {
+          "candidates": 28,
+          "absent": 72,
+          "zero_candidates": 0,
+          "zero_fraction": 0.72
+        }
+      }
+    },
+    "V03": {
+      "query": "web sales and service systems",
+      "tokens": [
+        "web",
+        "sales",
+        "and",
+        "service",
+        "systems"
+      ],
+      "indexed_tokens": [
+        "and",
+        "sales",
+        "service",
+        "systems",
+        "web"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/c-systems",
+        "https://cso.kmi.open.ac.uk/topics/e-service",
+        "https://cso.kmi.open.ac.uk/topics/optimal_systems",
+        "https://cso.kmi.open.ac.uk/topics/p2p_systems",
+        "https://cso.kmi.open.ac.uk/topics/sales",
+        "https://cso.kmi.open.ac.uk/topics/web2.0",
+        "https://cso.kmi.open.ac.uk/topics/web_2.0"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/c-systems",
+        "https://cso.kmi.open.ac.uk/topics/e-service",
+        "https://cso.kmi.open.ac.uk/topics/optimal_systems",
+        "https://cso.kmi.open.ac.uk/topics/p2p_systems",
+        "https://cso.kmi.open.ac.uk/topics/sales",
+        "https://cso.kmi.open.ac.uk/topics/web2.0",
+        "https://cso.kmi.open.ac.uk/topics/web_2.0"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 0,
+          "zero_fraction": 0.0
+        },
+        "semantic": {
+          "candidates": 98,
+          "absent": 2,
+          "zero_candidates": 0,
+          "zero_fraction": 0.020000000000000018
+        }
+      }
+    },
+    "V04": {
+      "query": "cryptography and data security",
+      "tokens": [
+        "cryptography",
+        "and",
+        "data",
+        "security"
+      ],
+      "indexed_tokens": [
+        "and",
+        "cryptography",
+        "data",
+        "security"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/cryptography",
+        "https://cso.kmi.open.ac.uk/topics/data_security"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/cryptography",
+        "https://cso.kmi.open.ac.uk/topics/data_security"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 4,
+          "zero_fraction": 0.040000000000000036
+        },
+        "semantic": {
+          "candidates": 39,
+          "absent": 61,
+          "zero_candidates": 0,
+          "zero_fraction": 0.61
+        }
+      }
+    },
+    "V05": {
+      "query": "clustering and pattern mining",
+      "tokens": [
+        "clustering",
+        "and",
+        "pattern",
+        "mining"
+      ],
+      "indexed_tokens": [
+        "and",
+        "clustering",
+        "mining",
+        "pattern"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/clustering"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/clustering"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 98,
+          "absent": 2,
+          "zero_candidates": 0,
+          "zero_fraction": 0.020000000000000018
+        },
+        "semantic": {
+          "candidates": 16,
+          "absent": 84,
+          "zero_candidates": 0,
+          "zero_fraction": 0.84
+        }
+      }
+    },
+    "V06": {
+      "query": "decision support and intelligent systems",
+      "tokens": [
+        "decision",
+        "support",
+        "and",
+        "intelligent",
+        "systems"
+      ],
+      "indexed_tokens": [
+        "and",
+        "decision",
+        "intelligent",
+        "support",
+        "systems"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/intelligent_systems"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/intelligent_systems"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 0,
+          "zero_fraction": 0.0
+        },
+        "semantic": {
+          "candidates": 6,
+          "absent": 94,
+          "zero_candidates": 0,
+          "zero_fraction": 0.94
+        }
+      }
+    },
+    "D01": {
+      "query": "algoritma naive bayes",
+      "tokens": [
+        "algoritma",
+        "naive",
+        "bayes"
+      ],
+      "indexed_tokens": [
+        "algoritma",
+        "bayes",
+        "naive"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/naive_bayes"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/naive_bayes"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 77,
+          "absent": 23,
+          "zero_candidates": 0,
+          "zero_fraction": 0.22999999999999998
+        },
+        "semantic": {
+          "candidates": 21,
+          "absent": 79,
+          "zero_candidates": 0,
+          "zero_fraction": 0.79
+        }
+      }
+    },
+    "D02": {
+      "query": "analisis sentimen",
+      "tokens": [
+        "analisis",
+        "sentimen"
+      ],
+      "indexed_tokens": [
+        "analisis",
+        "sentimen"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/sentiment_analysis"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/sentiment_analysis"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 77,
+          "zero_fraction": 0.77
+        },
+        "semantic": {
+          "candidates": 22,
+          "absent": 78,
+          "zero_candidates": 0,
+          "zero_fraction": 0.78
+        }
+      }
+    },
+    "D03": {
+      "query": "klasifikasi dan deteksi",
+      "tokens": [
+        "klasifikasi",
+        "deteksi"
+      ],
+      "indexed_tokens": [
+        "deteksi",
+        "klasifikasi"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/classification"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/classification"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 53,
+          "absent": 47,
+          "zero_candidates": 0,
+          "zero_fraction": 0.47
+        },
+        "semantic": {
+          "candidates": 44,
+          "absent": 56,
+          "zero_candidates": 0,
+          "zero_fraction": 0.56
+        }
+      }
+    },
+    "D04": {
+      "query": "enkripsi aes",
+      "tokens": [
+        "enkripsi",
+        "aes"
+      ],
+      "indexed_tokens": [
+        "aes",
+        "enkripsi"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/advanced_encryption_standard_%28aes%29"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/advanced_encryption_standard_%28aes%29"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 24,
+          "absent": 76,
+          "zero_candidates": 0,
+          "zero_fraction": 0.76
+        },
+        "semantic": {
+          "candidates": 17,
+          "absent": 83,
+          "zero_candidates": 0,
+          "zero_fraction": 0.83
+        }
+      }
+    },
+    "D05": {
+      "query": "kriptografi dan keamanan data",
+      "tokens": [
+        "kriptografi",
+        "keamanan",
+        "data"
+      ],
+      "indexed_tokens": [
+        "data",
+        "keamanan",
+        "kriptografi"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/cryptography",
+        "https://cso.kmi.open.ac.uk/topics/data_security"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/cryptography",
+        "https://cso.kmi.open.ac.uk/topics/data_security"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 38,
+          "zero_fraction": 0.38
+        },
+        "semantic": {
+          "candidates": 39,
+          "absent": 61,
+          "zero_candidates": 0,
+          "zero_fraction": 0.61
+        }
+      }
+    },
+    "D06": {
+      "query": "klasterisasi dan asosiasi data",
+      "tokens": [
+        "klasterisasi",
+        "asosiasi",
+        "data"
+      ],
+      "indexed_tokens": [
+        "asosiasi",
+        "data",
+        "klasterisasi"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/association_rules",
+        "https://cso.kmi.open.ac.uk/topics/clustering"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/association_rules",
+        "https://cso.kmi.open.ac.uk/topics/clustering"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 60,
+          "zero_fraction": 0.6
+        },
+        "semantic": {
+          "candidates": 17,
+          "absent": 83,
+          "zero_candidates": 0,
+          "zero_fraction": 0.83
+        }
+      }
+    },
+    "D07": {
+      "query": "laravel",
+      "tokens": [
+        "laravel"
+      ],
+      "indexed_tokens": [
+        "laravel"
+      ],
+      "matched_topics": [],
+      "indexed_topics": [],
+      "branches": {
+        "keyword": {
+          "candidates": 19,
+          "absent": 81,
+          "zero_candidates": 0,
+          "zero_fraction": 0.81
+        },
+        "semantic": {
+          "candidates": 0,
+          "absent": 100,
+          "zero_candidates": 0,
+          "zero_fraction": 1.0
+        }
+      }
+    },
+    "D08": {
+      "query": "content management system",
+      "tokens": [
+        "content",
+        "management",
+        "system"
+      ],
+      "indexed_tokens": [
+        "content",
+        "management",
+        "system"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/content_management_system"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/content_management_system"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 85,
+          "absent": 15,
+          "zero_candidates": 0,
+          "zero_fraction": 0.15000000000000002
+        },
+        "semantic": {
+          "candidates": 20,
+          "absent": 80,
+          "zero_candidates": 0,
+          "zero_fraction": 0.8
+        }
+      }
+    },
+    "D09": {
+      "query": "aplikasi penjualan dan crm",
+      "tokens": [
+        "aplikasi",
+        "penjualan",
+        "crm"
+      ],
+      "indexed_tokens": [
+        "aplikasi",
+        "crm",
+        "penjualan"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/crm",
+        "https://cso.kmi.open.ac.uk/topics/customer_relationship_management",
+        "https://cso.kmi.open.ac.uk/topics/e-commerce"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/crm",
+        "https://cso.kmi.open.ac.uk/topics/customer_relationship_management",
+        "https://cso.kmi.open.ac.uk/topics/e-commerce"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 99,
+          "absent": 1,
+          "zero_candidates": 0,
+          "zero_fraction": 0.010000000000000009
+        },
+        "semantic": {
+          "candidates": 65,
+          "absent": 35,
+          "zero_candidates": 0,
+          "zero_fraction": 0.35
+        }
+      }
+    },
+    "D10": {
+      "query": "sistem penunjang keputusan dan bundling",
+      "tokens": [
+        "sistem",
+        "penunjang",
+        "keputusan",
+        "bundling"
+      ],
+      "indexed_tokens": [
+        "bundling",
+        "keputusan",
+        "penunjang",
+        "sistem"
+      ],
+      "matched_topics": [
+        "https://cso.kmi.open.ac.uk/topics/decision_support_systems"
+      ],
+      "indexed_topics": [
+        "https://cso.kmi.open.ac.uk/topics/decision_support_systems"
+      ],
+      "branches": {
+        "keyword": {
+          "candidates": 100,
+          "absent": 0,
+          "zero_candidates": 5,
+          "zero_fraction": 0.050000000000000044
+        },
+        "semantic": {
+          "candidates": 16,
+          "absent": 84,
+          "zero_candidates": 0,
+          "zero_fraction": 0.84
+        }
+      }
+    }
+  },
+  "zero_and_ties": {
+    "keyword_zero": 0.0,
+    "semantic_zero": 0.00903603342616594,
+    "synthetic_tied_raw": 0.5,
+    "synthetic_normalized_before_tie": 0.0,
+    "synthetic_normalized_at_tie": 0.75,
+    "raw_calibration_zero_counts": {
+      "keyword": 607,
+      "semantic": 1145
+    },
+    "zero_document_norm_and_zero_query_norm_return_raw_zero": true,
+    "d07_semantic_fusion_constant": 0.00451801671308297
+  },
+  "toy_ar": {
+    "sentences": [
+      "naive bayes sentimen",
+      "naive bayes sentimen",
+      "naive bayes berita",
+      "sentimen",
+      "berita",
+      "berita"
+    ],
+    "transactions": [
+      [
+        [
+          "naive bayes",
+          "sentimen"
+        ],
+        2
+      ],
+      [
+        [
+          "berita",
+          "naive bayes"
+        ],
+        1
+      ],
+      [
+        [
+          "sentimen"
+        ],
+        1
+      ],
+      [
+        [
+          "berita"
+        ],
+        2
+      ]
+    ],
+    "itemsets": [
+      [
+        [
+          "berita"
+        ],
+        3
+      ],
+      [
+        [
+          "naive bayes"
+        ],
+        3
+      ],
+      [
+        [
+          "sentimen"
+        ],
+        3
+      ],
+      [
+        [
+          "naive bayes",
+          "sentimen"
+        ],
+        2
+      ]
+    ],
+    "rules": [
+      {
+        "antecedent": [
+          "naive bayes"
+        ],
+        "consequent": [
+          "sentimen"
+        ],
+        "support_count": 2,
+        "antecedent_count": 3,
+        "support": 0.3333333333333333,
+        "confidence": 0.6666666666666666
+      }
+    ],
+    "expanded": [
+      "naive bayes sentimen",
+      [
+        "sentimen"
+      ]
+    ],
+    "expansion_retrieval_calls": [
+      [
+        "naive bayes",
+        1,
+        [],
+        [],
+        []
+      ],
+      [
+        "naive bayes",
+        1,
+        [
+          "sentimen"
+        ],
+        [],
+        []
+      ]
+    ]
+  },
+  "metric_checks": {
+    "empty ranking": {
+      "retrieved": 0,
+      "relevant": 1,
+      "relevant_retrieved": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "empty relevance": {
+      "retrieved": 1,
+      "relevant": 0,
+      "relevant_retrieved": 0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "both empty": {
+      "retrieved": 0,
+      "relevant": 0,
+      "relevant_retrieved": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "below k": {
+      "retrieved": 2,
+      "relevant": 3,
+      "relevant_retrieved": 1,
+      "tp": 1,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1": 0.4
+    },
+    "duplicate": {
+      "retrieved": 2,
+      "relevant": 2,
+      "relevant_retrieved": 1,
+      "tp": 1,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    }
+  },
+  "preprocessing": {
+    "examples": {
+      "C++": {
+        "tokenized": [
+          "C"
+        ],
+        "retained": [],
+        "topics": []
+      },
+      "C#": {
+        "tokenized": [
+          "C"
+        ],
+        "retained": [],
+        "topics": []
+      },
+      "C": {
+        "tokenized": [
+          "C"
+        ],
+        "retained": [],
+        "topics": []
+      },
+      "B2B": {
+        "tokenized": [
+          "B",
+          "B"
+        ],
+        "retained": [],
+        "topics": []
+      },
+      "B2C": {
+        "tokenized": [
+          "B",
+          "C"
+        ],
+        "retained": [],
+        "topics": []
+      },
+      "SHA-256": {
+        "tokenized": [
+          "SHA"
+        ],
+        "retained": [
+          "sha"
+        ],
+        "topics": [
+          "https://cso.kmi.open.ac.uk/topics/sha-1",
+          "https://cso.kmi.open.ac.uk/topics/sha-3"
+        ]
+      },
+      "SHA-512": {
+        "tokenized": [
+          "SHA"
+        ],
+        "retained": [
+          "sha"
+        ],
+        "topics": [
+          "https://cso.kmi.open.ac.uk/topics/sha-1",
+          "https://cso.kmi.open.ac.uk/topics/sha-3"
+        ]
+      },
+      "YOLOv8": {
+        "tokenized": [
+          "YOLOv"
+        ],
+        "retained": [
+          "yolov"
+        ],
+        "topics": []
+      },
+      "YOLOv5": {
+        "tokenized": [
+          "YOLOv"
+        ],
+        "retained": [
+          "yolov"
+        ],
+        "topics": []
+      },
+      "content dan management system": {
+        "tokenized": [
+          "content",
+          "dan",
+          "management",
+          "system"
+        ],
+        "retained": [
+          "content",
+          "management",
+          "system"
+        ],
+        "topics": [
+          "https://cso.kmi.open.ac.uk/topics/content_management_system"
+        ]
+      },
+      "content management system": {
+        "tokenized": [
+          "content",
+          "management",
+          "system"
+        ],
+        "retained": [
+          "content",
+          "management",
+          "system"
+        ],
+        "topics": [
+          "https://cso.kmi.open.ac.uk/topics/content_management_system"
+        ]
+      }
+    },
+    "feedback_d03": {
+      "2111510703-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 2,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 71,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 71,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 0,
+          "bibliography kompas": 0
+        }
+      },
+      "2111500688-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 2,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 103,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 103,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 9,
+          "bibliography kompas": 1
+        }
+      },
+      "2211501073-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 2,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 141,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 141,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 22,
+          "bibliography kompas": 0
+        }
+      },
+      "2011520166-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 2,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 108,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 108,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 0,
+          "bibliography kompas": 0
+        }
+      },
+      "2111501744-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 2,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 104,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 104,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 12,
+          "bibliography kompas": 0
+        }
+      },
+      "2111500423-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 1,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 76,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 76,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 0,
+          "bibliography kompas": 0
+        }
+      },
+      "2111500324-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 2,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 97,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 97,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 7,
+          "bibliography kompas": 0
+        }
+      },
+      "2111501173-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 2,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 88,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 88,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 0,
+          "bibliography kompas": 0
+        }
+      },
+      "2111501702-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 2,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 91,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 91,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 1,
+          "bibliography kompas": 0
+        }
+      },
+      "2111501611-Full Text.txt": {
+        "raw_line_occurrences": {
+          "daftar isi": 2,
+          "daftar pustaka": 2,
+          "references": 0,
+          "perpustakaan suhanah": 95,
+          "perpustakaan universitas": 0
+        },
+        "retained_transactions_with_markers": {
+          "suhanah university": 95,
+          "contents heading": 0,
+          "bibliography heading": 0,
+          "bibliography doi": 12,
+          "bibliography kompas": 0
+        }
+      }
+    },
+    "tracked_stopwords_missing_from_index": [],
+    "additional_index_stopwords": [
+      "a",
+      "abstrak",
+      "achmad",
+      "agus",
+      "al",
+      "b",
+      "bab",
+      "batasan",
+      "bentuk",
+      "berbasis",
+      "berbeda",
+      "berdasarkan",
+      "berfungsi",
+      "berhasil",
+      "berisi",
+      "berjalan",
+      "bersifat",
+      "bertujuan",
+      "budi",
+      "c",
+      "cepat",
+      "d",
+      "daftar",
+      "dasar",
+      "dekan",
+      "diajukan",
+      "diharapkan",
+      "dikembangkan",
+      "diperoleh",
+      "dipilih",
+      "diproses",
+      "dirancang",
+      "disusun",
+      "ditampilkan",
+      "diterapkan",
+      "dosen",
+      "dr",
+      "e",
+      "efektif",
+      "efisien",
+      "f",
+      "fakultas",
+      "g",
+      "gambar",
+      "gelar",
+      "h",
+      "halaman",
+      "hasil",
+      "i",
+      "ii",
+      "iii",
+      "implementasi",
+      "isi",
+      "iv",
+      "j",
+      "jakarta",
+      "judul",
+      "jurnal",
+      "kasih",
+      "kesimpulan",
+      "keterangan",
+      "khusus",
+      "kom",
+      "langkah",
+      "langsung",
+      "laporan",
+      "latar",
+      "luhur",
+      "m",
+      "manfaat",
+      "meliputi",
+      "memahami",
+      "memanfaatkan",
+      "membangun",
+      "membantu",
+      "memenuhi",
+      "memilih",
+      "memiliki",
+      "memperoleh",
+      "memudahkan",
+      "menampilkan",
+      "mencakup",
+      "mendukung",
+      "menentukan",
+      "menerapkan",
+      "menggambarkan",
+      "menghasilkan",
+      "mengubah",
+      "meningkatkan",
+      "menyelesaikan",
+      "metode",
+      "metodologi",
+      "mudah",
+      "n",
+      "nama",
+      "no",
+      "nya",
+      "of",
+      "optimal",
+      "orang",
+      "p",
+      "pembahasan",
+      "pembimbing",
+      "pendahuluan",
+      "pendekatan",
+      "penelitian",
+      "penerapan",
+      "pengantar",
+      "pengembangan",
+      "penggunaan",
+      "penulis",
+      "penulisan",
+      "penutup",
+      "penyusunan",
+      "perbedaan",
+      "permasalahan",
+      "perpustakaan",
+      "persyaratan",
+      "perubahan",
+      "prof",
+      "proses",
+      "puji",
+      "pustaka",
+      "r",
+      "rahmat",
+      "rektor",
+      "s",
+      "salah",
+      "saran",
+      "sarjana",
+      "sesuai",
+      "setyo",
+      "sistematika",
+      "sistematis",
+      "struktur",
+      "studi",
+      "syukur",
+      "t",
+      "tabel",
+      "tahap",
+      "tahapan",
+      "teori",
+      "terima",
+      "terkait",
+      "tersedia",
+      "terstruktur",
+      "tingkat",
+      "total",
+      "tugas",
+      "tujuan",
+      "universitas",
+      "utama",
+      "v",
+      "vi",
+      "vii",
+      "viii",
+      "x"
+    ],
+    "section_samples": {
+      "contents": [
+        "flowchart",
+        "split",
+        "dataset"
+      ],
+      "bibliography": [
+        "https",
+        "doi",
+        "org",
+        "electronics",
+        "gurning",
+        "y",
+        "saragih",
+        "lase",
+        "y",
+        "y",
+        "julham"
+      ]
+    }
+  },
+  "cso_trace": {
+    "D06": {
+      "matched_fragments": [
+        {
+          "phrase": "klasterisasi",
+          "topics": [
+            "https://cso.kmi.open.ac.uk/topics/clustering"
+          ]
+        },
+        {
+          "phrase": "asosiasi data",
+          "topics": [
+            "https://cso.kmi.open.ac.uk/topics/association_rules"
+          ]
+        }
+      ],
+      "seed_phrases": {
+        "klasterisasi": [
+          "https://cso.kmi.open.ac.uk/topics/clustering"
+        ],
+        "asosiasi data": [
+          "https://cso.kmi.open.ac.uk/topics/association_rules"
+        ],
+        "data": [
+          "https://cso.kmi.open.ac.uk/topics/3d_data"
+        ]
+      },
+      "seeds": [
+        "https://cso.kmi.open.ac.uk/topics/3d_data",
+        "https://cso.kmi.open.ac.uk/topics/association_rules",
+        "https://cso.kmi.open.ac.uk/topics/clustering"
+      ],
+      "threshold": 0.1,
+      "neighbors": [
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_data",
+          "topic": "https://cso.kmi.open.ac.uk/topics/2-d_model",
+          "relation": "narrower",
+          "labels": [
+            "2-d model"
+          ],
+          "similarity": 0.2727272727272727,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_data",
+          "topic": "https://cso.kmi.open.ac.uk/topics/3d_model_retrieval",
+          "relation": "narrower",
+          "labels": [
+            "3d model retrieval"
+          ],
+          "similarity": 0.075,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_data",
+          "topic": "https://cso.kmi.open.ac.uk/topics/3d_object_recognition",
+          "relation": "narrower",
+          "labels": [
+            "3d object recognition"
+          ],
+          "similarity": 0.13043478260869565,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_data",
+          "topic": "https://cso.kmi.open.ac.uk/topics/3d_object_retrieval",
+          "relation": "narrower",
+          "labels": [
+            "3d object retrieval"
+          ],
+          "similarity": 0.09090909090909091,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_data",
+          "topic": "https://cso.kmi.open.ac.uk/topics/line_drawing",
+          "relation": "narrower",
+          "labels": [
+            "line drawing"
+          ],
+          "similarity": 0.13636363636363635,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_data",
+          "topic": "https://cso.kmi.open.ac.uk/topics/line_drawings",
+          "relation": "narrower",
+          "labels": [
+            "line drawings"
+          ],
+          "similarity": 0.13636363636363635,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_data",
+          "topic": "https://cso.kmi.open.ac.uk/topics/point_cloud",
+          "relation": "narrower",
+          "labels": [
+            "point cloud"
+          ],
+          "similarity": 0.17647058823529413,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_data",
+          "topic": "https://cso.kmi.open.ac.uk/topics/point_clouds",
+          "relation": "narrower",
+          "labels": [
+            "point clouds"
+          ],
+          "similarity": 0.17647058823529413,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_data",
+          "topic": "https://cso.kmi.open.ac.uk/topics/three_dimensional_computer_graphics",
+          "relation": "broader",
+          "labels": [
+            "three dimensional computer graphics"
+          ],
+          "similarity": 0.6666666666666666,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/apriori",
+          "relation": "narrower",
+          "labels": [
+            "apriori"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/association_rule",
+          "relation": "equivalent",
+          "labels": [
+            "association rule"
+          ],
+          "similarity": 1.0,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/association_rule_mining",
+          "relation": "equivalent",
+          "labels": [
+            "association rule mining"
+          ],
+          "similarity": 1.0,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/association_rules_mining",
+          "relation": "equivalent",
+          "labels": [
+            "association rules mining"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/associative_processing",
+          "relation": "narrower",
+          "labels": [
+            "associative processing"
+          ],
+          "similarity": 0.14285714285714285,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/data_mining",
+          "relation": "broader",
+          "labels": [
+            "data mining"
+          ],
+          "similarity": 0.5,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/frequent_item_sets",
+          "relation": "narrower",
+          "labels": [
+            "frequent item sets"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/frequent_itemset",
+          "relation": "narrower",
+          "labels": [
+            "frequent itemset"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/frequent_itemset_mining",
+          "relation": "narrower",
+          "labels": [
+            "frequent itemset mining"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/frequent_itemsets",
+          "relation": "narrower",
+          "labels": [
+            "frequent itemsets"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/frequent_pattern",
+          "relation": "narrower",
+          "labels": [
+            "frequent pattern"
+          ],
+          "similarity": 0.18181818181818182,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/frequent_pattern_mining",
+          "relation": "narrower",
+          "labels": [
+            "frequent pattern mining"
+          ],
+          "similarity": 0.18181818181818182,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/frequent_patterns",
+          "relation": "narrower",
+          "labels": [
+            "frequent patterns"
+          ],
+          "similarity": 0.18181818181818182,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/item_sets",
+          "relation": "narrower",
+          "labels": [
+            "item sets"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/mining_association_rules",
+          "relation": "equivalent",
+          "labels": [
+            "mining association rules"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/mining_associations",
+          "relation": "narrower",
+          "labels": [
+            "mining associations"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/mining_frequent_itemsets",
+          "relation": "narrower",
+          "labels": [
+            "mining frequent itemsets"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/rule_mining",
+          "relation": "narrower",
+          "labels": [
+            "rule mining"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/association_rules",
+          "topic": "https://cso.kmi.open.ac.uk/topics/rule_mining_algorithms",
+          "relation": "narrower",
+          "labels": [
+            "rule mining algorithms"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/agglomerative_hierarchical_clustering",
+          "relation": "narrower",
+          "labels": [
+            "agglomerative hierarchical clustering"
+          ],
+          "similarity": 0.15384615384615385,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/c-means",
+          "relation": "narrower",
+          "labels": [
+            "c-means"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/cluster-based",
+          "relation": "narrower",
+          "labels": [
+            "cluster-based"
+          ],
+          "similarity": 0.18181818181818182,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/cluster-heads",
+          "relation": "narrower",
+          "labels": [
+            "cluster-heads"
+          ],
+          "similarity": 0.18181818181818182,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/cluster_head",
+          "relation": "narrower",
+          "labels": [
+            "cluster head"
+          ],
+          "similarity": 0.18181818181818182,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/cluster_heads",
+          "relation": "narrower",
+          "labels": [
+            "cluster heads"
+          ],
+          "similarity": 0.18181818181818182,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_algorithm",
+          "relation": "equivalent",
+          "labels": [
+            "clustering algorithm"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_algorithms",
+          "relation": "equivalent",
+          "labels": [
+            "clustering algorithms"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_analysis",
+          "relation": "narrower",
+          "labels": [
+            "clustering analysis"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_approach",
+          "relation": "narrower",
+          "labels": [
+            "clustering approach"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_data",
+          "relation": "narrower",
+          "labels": [
+            "clustering data"
+          ],
+          "similarity": 0.15384615384615385,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_method",
+          "relation": "narrower",
+          "labels": [
+            "clustering method"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_methods",
+          "relation": "narrower",
+          "labels": [
+            "clustering methods"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_problems",
+          "relation": "narrower",
+          "labels": [
+            "clustering problems"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_process",
+          "relation": "narrower",
+          "labels": [
+            "clustering process"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_results",
+          "relation": "narrower",
+          "labels": [
+            "clustering results"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/clustering_techniques",
+          "relation": "narrower",
+          "labels": [
+            "clustering techniques"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/data_clustering",
+          "relation": "narrower",
+          "labels": [
+            "data clustering"
+          ],
+          "similarity": 0.15384615384615385,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/data_mining",
+          "relation": "broader",
+          "labels": [
+            "data mining"
+          ],
+          "similarity": 0.5,
+          "reason": "another path selected for URI"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/data_points",
+          "relation": "narrower",
+          "labels": [
+            "data points"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+          "relation": "narrower",
+          "labels": [
+            "document clustering"
+          ],
+          "similarity": 0.14285714285714285,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fcm",
+          "relation": "narrower",
+          "labels": [
+            "fcm"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fcm_clustering",
+          "relation": "narrower",
+          "labels": [
+            "fcm clustering"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy c-means"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_%28fcm%29",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy c-means (fcm)"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy c-means clustering"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering_algorithms",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy c-means clustering algorithms"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_c_mean",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy c mean"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy c means clustering"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_clustering",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy clustering"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_clustering_method",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy clustering method"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_clustering_techniques",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy clustering techniques"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/fuzzy_clusters",
+          "relation": "narrower",
+          "labels": [
+            "fuzzy clusters"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/hier-archical_clustering",
+          "relation": "narrower",
+          "labels": [
+            "hier-archical clustering"
+          ],
+          "similarity": 0.125,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/hierarchical_clustering",
+          "relation": "narrower",
+          "labels": [
+            "hierarchical clustering"
+          ],
+          "similarity": 0.125,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/incremental_clustering",
+          "relation": "narrower",
+          "labels": [
+            "incremental clustering"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/k-means",
+          "relation": "narrower",
+          "labels": [
+            "k-means"
+          ],
+          "similarity": 0.15384615384615385,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/k-means_algorithm",
+          "relation": "narrower",
+          "labels": [
+            "k-means algorithm"
+          ],
+          "similarity": 0.15384615384615385,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/k-means_algorithms",
+          "relation": "narrower",
+          "labels": [
+            "k-means algorithms"
+          ],
+          "similarity": 0.15384615384615385,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/k-means_clustering",
+          "relation": "narrower",
+          "labels": [
+            "k-means clustering"
+          ],
+          "similarity": 0.15384615384615385,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+          "relation": "narrower",
+          "labels": [
+            "k-nearest neighbor"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+          "relation": "narrower",
+          "labels": [
+            "k-nearest neighbors"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/k-nn_algorithm",
+          "relation": "narrower",
+          "labels": [
+            "k-nn algorithm"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+          "relation": "narrower",
+          "labels": [
+            "k nearest neighbor"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/knn",
+          "relation": "narrower",
+          "labels": [
+            "knn"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/nearest_neighbor",
+          "relation": "narrower",
+          "labels": [
+            "nearest neighbor"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+          "relation": "narrower",
+          "labels": [
+            "nearest neighbors"
+          ],
+          "similarity": 0.4,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/network_life-time",
+          "relation": "narrower",
+          "labels": [
+            "network life-time"
+          ],
+          "similarity": 0.06666666666666667,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/network_lifetime",
+          "relation": "narrower",
+          "labels": [
+            "network lifetime"
+          ],
+          "similarity": 0.06666666666666667,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/real_data_sets",
+          "relation": "narrower",
+          "labels": [
+            "real data sets"
+          ],
+          "similarity": 0.2222222222222222,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/semi-supervised_clustering",
+          "relation": "narrower",
+          "labels": [
+            "semi-supervised clustering"
+          ],
+          "similarity": 0.4,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/som_algorithms",
+          "relation": "narrower",
+          "labels": [
+            "som algorithms"
+          ],
+          "similarity": 0.16666666666666666,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/spatial_clustering",
+          "relation": "narrower",
+          "labels": [
+            "spatial clustering"
+          ],
+          "similarity": 0.10526315789473684,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/spectral_clustering",
+          "relation": "narrower",
+          "labels": [
+            "spectral clustering"
+          ],
+          "similarity": 0.16666666666666666,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/text_clustering",
+          "relation": "narrower",
+          "labels": [
+            "text clustering"
+          ],
+          "similarity": 0.07407407407407407,
+          "reason": "below threshold"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/trajectory_clustering",
+          "relation": "narrower",
+          "labels": [
+            "trajectory clustering"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/clustering",
+          "topic": "https://cso.kmi.open.ac.uk/topics/unsupervised_learning",
+          "relation": "narrower",
+          "labels": [
+            "unsupervised learning"
+          ],
+          "similarity": 0.16666666666666666,
+          "reason": "accepted"
+        }
+      ]
+    },
+    "D08": {
+      "matched_fragments": [
+        {
+          "phrase": "content management system",
+          "topics": [
+            "https://cso.kmi.open.ac.uk/topics/content_management_system"
+          ]
+        }
+      ],
+      "seed_phrases": {
+        "content": [
+          "https://cso.kmi.open.ac.uk/topics/3d_content"
+        ],
+        "content management": [
+          "https://cso.kmi.open.ac.uk/topics/content_management"
+        ],
+        "system": [
+          "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "https://cso.kmi.open.ac.uk/topics/system_f"
+        ]
+      },
+      "seeds": [
+        "https://cso.kmi.open.ac.uk/topics/3d_content",
+        "https://cso.kmi.open.ac.uk/topics/content_management",
+        "https://cso.kmi.open.ac.uk/topics/p2p_system",
+        "https://cso.kmi.open.ac.uk/topics/system_f"
+      ],
+      "threshold": 0.1,
+      "neighbors": [
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/3d_content",
+          "topic": "https://cso.kmi.open.ac.uk/topics/three_dimensional_computer_graphics",
+          "relation": "broader",
+          "labels": [
+            "three dimensional computer graphics"
+          ],
+          "similarity": 0.6666666666666666,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/content_management",
+          "topic": "https://cso.kmi.open.ac.uk/topics/knowledge_engineering",
+          "relation": "broader",
+          "labels": [
+            "knowledge engineering"
+          ],
+          "similarity": 0.8333333333333334,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/bit_torrents",
+          "relation": "narrower",
+          "labels": [
+            "bit torrents"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/bittorrent",
+          "relation": "narrower",
+          "labels": [
+            "bittorrent"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/blockchain",
+          "relation": "narrower",
+          "labels": [
+            "blockchain"
+          ],
+          "similarity": 0.1951219512195122,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/blockchain_technology",
+          "relation": "narrower",
+          "labels": [
+            "blockchain technology"
+          ],
+          "similarity": 0.1951219512195122,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/blockchains",
+          "relation": "narrower",
+          "labels": [
+            "blockchains"
+          ],
+          "similarity": 0.1951219512195122,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/chord",
+          "relation": "narrower",
+          "labels": [
+            "chord"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/computer_communication_networks",
+          "relation": "broader",
+          "labels": [
+            "computer communication networks"
+          ],
+          "similarity": 0.125,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/computer_network",
+          "relation": "broader",
+          "labels": [
+            "computer network"
+          ],
+          "similarity": 0.125,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/computer_networks",
+          "relation": "broader",
+          "labels": [
+            "computer networks"
+          ],
+          "similarity": 0.125,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/content_delivery_network",
+          "relation": "narrower",
+          "labels": [
+            "content delivery network"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/content_delivery_networks",
+          "relation": "narrower",
+          "labels": [
+            "content delivery networks"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/content_distribution",
+          "relation": "narrower",
+          "labels": [
+            "content distribution"
+          ],
+          "similarity": 0.22857142857142856,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/distributed_computer_systems",
+          "relation": "broader",
+          "labels": [
+            "distributed computer systems"
+          ],
+          "similarity": 0.375,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/file-sharing",
+          "relation": "narrower",
+          "labels": [
+            "file-sharing"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/file_sharing",
+          "relation": "narrower",
+          "labels": [
+            "file sharing"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/free-riders",
+          "relation": "narrower",
+          "labels": [
+            "free-riders"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/free-riding",
+          "relation": "narrower",
+          "labels": [
+            "free-riding"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/free_riding",
+          "relation": "narrower",
+          "labels": [
+            "free riding"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/gnutella",
+          "relation": "narrower",
+          "labels": [
+            "gnutella"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/incentive_mechanism",
+          "relation": "narrower",
+          "labels": [
+            "incentive mechanism"
+          ],
+          "similarity": 0.3076923076923077,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/incentive_mechanisms",
+          "relation": "narrower",
+          "labels": [
+            "incentive mechanisms"
+          ],
+          "similarity": 0.3076923076923077,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/internet",
+          "relation": "broader",
+          "labels": [
+            "internet"
+          ],
+          "similarity": 0.125,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/jxta",
+          "relation": "narrower",
+          "labels": [
+            "jxta"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/large-scale_distributed_system",
+          "relation": "narrower",
+          "labels": [
+            "large-scale distributed system"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/live_streaming",
+          "relation": "narrower",
+          "labels": [
+            "live streaming"
+          ],
+          "similarity": 0.26666666666666666,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/malicious_peer",
+          "relation": "narrower",
+          "labels": [
+            "malicious peer"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/overlay_network",
+          "relation": "narrower",
+          "labels": [
+            "overlay network"
+          ],
+          "similarity": 0.21052631578947367,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/overlay_networks",
+          "relation": "narrower",
+          "labels": [
+            "overlay networks"
+          ],
+          "similarity": 0.21052631578947367,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/p2p",
+          "relation": "equivalent",
+          "labels": [
+            "p2p"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/p2p_applications",
+          "relation": "equivalent",
+          "labels": [
+            "p2p applications"
+          ],
+          "similarity": 1.0,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/p2p_environment",
+          "relation": "narrower",
+          "labels": [
+            "p2p environment"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/p2p_network",
+          "relation": "equivalent",
+          "labels": [
+            "p2p network"
+          ],
+          "similarity": 1.0,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/p2p_networks",
+          "relation": "equivalent",
+          "labels": [
+            "p2p networks"
+          ],
+          "similarity": 1.0,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/p2p_streaming",
+          "relation": "narrower",
+          "labels": [
+            "p2p streaming"
+          ],
+          "similarity": 0.26666666666666666,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/p2p_systems",
+          "relation": "equivalent",
+          "labels": [
+            "p2p systems"
+          ],
+          "similarity": 1.0,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer",
+          "relation": "equivalent",
+          "labels": [
+            "peer-to-peer"
+          ],
+          "similarity": 1.0,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_%28p2p%29",
+          "relation": "equivalent",
+          "labels": [
+            "peer-to-peer (p2p)"
+          ],
+          "similarity": 1.0,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_application",
+          "relation": "narrower",
+          "labels": [
+            "peer-to-peer application"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_architectures",
+          "relation": "narrower",
+          "labels": [
+            "peer-to-peer architectures"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_computing",
+          "relation": "narrower",
+          "labels": [
+            "peer-to-peer computing"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_file_sharing",
+          "relation": "narrower",
+          "labels": [
+            "peer-to-peer file sharing"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_network",
+          "relation": "equivalent",
+          "labels": [
+            "peer-to-peer network"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_networks",
+          "relation": "equivalent",
+          "labels": [
+            "peer-to-peer networks"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_streaming",
+          "relation": "narrower",
+          "labels": [
+            "peer-to-peer streaming"
+          ],
+          "similarity": 0.27586206896551724,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_system",
+          "relation": "equivalent",
+          "labels": [
+            "peer-to-peer system"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_systems",
+          "relation": "equivalent",
+          "labels": [
+            "peer-to-peer systems"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_technologies",
+          "relation": "equivalent",
+          "labels": [
+            "peer-to-peer technologies"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer-to-peer_video_streaming",
+          "relation": "narrower",
+          "labels": [
+            "peer-to-peer video streaming"
+          ],
+          "similarity": 0.25806451612903225,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer_selection",
+          "relation": "narrower",
+          "labels": [
+            "peer selection"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer_to_peer",
+          "relation": "equivalent",
+          "labels": [
+            "peer to peer"
+          ],
+          "similarity": 1.0,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer_to_peer_%28p2p%29_network",
+          "relation": "equivalent",
+          "labels": [
+            "peer to peer (p2p) network"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/peer_to_peer_networks",
+          "relation": "equivalent",
+          "labels": [
+            "peer to peer networks"
+          ],
+          "similarity": 1.0,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/pollution_attack",
+          "relation": "narrower",
+          "labels": [
+            "pollution attack"
+          ],
+          "similarity": 0.17391304347826086,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/replication_strategies",
+          "relation": "narrower",
+          "labels": [
+            "replication strategies"
+          ],
+          "similarity": 0.21621621621621623,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/resource_discovery",
+          "relation": "narrower",
+          "labels": [
+            "resource discovery"
+          ],
+          "similarity": 0.2857142857142857,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/structured_p2p",
+          "relation": "narrower",
+          "labels": [
+            "structured p2p"
+          ],
+          "similarity": 0.21621621621621623,
+          "reason": "accepted"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/structured_p2p_networks",
+          "relation": "narrower",
+          "labels": [
+            "structured p2p networks"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/super-peer",
+          "relation": "narrower",
+          "labels": [
+            "super-peer"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/traffic_identification",
+          "relation": "narrower",
+          "labels": [
+            "traffic identification"
+          ],
+          "similarity": 0.25806451612903225,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/unstructured_p2p_network",
+          "relation": "narrower",
+          "labels": [
+            "unstructured p2p network"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/p2p_system",
+          "topic": "https://cso.kmi.open.ac.uk/topics/unstructured_peer-to-peer_network",
+          "relation": "narrower",
+          "labels": [
+            "unstructured peer-to-peer network"
+          ],
+          "similarity": 0.3333333333333333,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/system_f",
+          "topic": "https://cso.kmi.open.ac.uk/topics/type_system",
+          "relation": "broader",
+          "labels": [
+            "type system"
+          ],
+          "similarity": 0.8666666666666667,
+          "reason": "not indexed"
+        },
+        {
+          "seed": "https://cso.kmi.open.ac.uk/topics/system_f",
+          "topic": "https://cso.kmi.open.ac.uk/topics/type_systems",
+          "relation": "broader",
+          "labels": [
+            "type systems"
+          ],
+          "similarity": 0.8666666666666667,
+          "reason": "not indexed"
+        }
+      ]
+    },
+    "D10": {
+      "matched_fragments": [
+        {
+          "phrase": "sistem penunjang keputusan",
+          "topics": [
+            "https://cso.kmi.open.ac.uk/topics/decision_support_systems"
+          ]
+        }
+      ],
+      "seed_phrases": {},
+      "seeds": [],
+      "threshold": 0.1,
+      "neighbors": []
+    }
+  },
+  "equivalence_d06": {
+    "cso_groups_among_added_uris": [
+      [
+        "https://cso.kmi.open.ac.uk/topics/association_rule",
+        "https://cso.kmi.open.ac.uk/topics/association_rule_mining"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset_mining",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemsets"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern",
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern_mining",
+        "https://cso.kmi.open.ac.uk/topics/frequent_patterns"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-means",
+        "https://cso.kmi.open.ac.uk/topics/k-means_algorithm",
+        "https://cso.kmi.open.ac.uk/topics/k-means_clustering"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors"
+      ]
+    ],
+    "asserted_edges": [
+      [
+        "https://cso.kmi.open.ac.uk/topics/association_rule",
+        "https://cso.kmi.open.ac.uk/topics/association_rule_mining",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/association_rule_mining",
+        "https://cso.kmi.open.ac.uk/topics/association_rule",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset_mining",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemsets",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemsets",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset_mining",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset_mining",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemsets",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset_mining",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemsets",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemsets",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemsets",
+        "https://cso.kmi.open.ac.uk/topics/frequent_itemset_mining",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern",
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern_mining",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern",
+        "https://cso.kmi.open.ac.uk/topics/frequent_patterns",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern",
+        "https://cso.kmi.open.ac.uk/topics/frequent_patterns",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern_mining",
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern_mining",
+        "https://cso.kmi.open.ac.uk/topics/frequent_patterns",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern_mining",
+        "https://cso.kmi.open.ac.uk/topics/frequent_patterns",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_patterns",
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/frequent_patterns",
+        "https://cso.kmi.open.ac.uk/topics/frequent_pattern_mining",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/fcm",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-means",
+        "https://cso.kmi.open.ac.uk/topics/k-means_algorithm",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-means",
+        "https://cso.kmi.open.ac.uk/topics/k-means_algorithm",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-means",
+        "https://cso.kmi.open.ac.uk/topics/k-means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-means_algorithm",
+        "https://cso.kmi.open.ac.uk/topics/k-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-means_algorithm",
+        "https://cso.kmi.open.ac.uk/topics/k-means_clustering",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/k-means",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/k-means_algorithm",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-means_clustering",
+        "https://cso.kmi.open.ac.uk/topics/k-means_algorithm",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#preferentialEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ],
+      [
+        "https://cso.kmi.open.ac.uk/topics/nearest_neighbors",
+        "https://cso.kmi.open.ac.uk/topics/knn",
+        "http://cso.kmi.open.ac.uk/schema/cso#relatedEquivalent"
+      ]
+    ],
+    "labels_by_uri": {
+      "https://cso.kmi.open.ac.uk/topics/association_rule": "association rule",
+      "https://cso.kmi.open.ac.uk/topics/association_rule_mining": "association rule mining",
+      "https://cso.kmi.open.ac.uk/topics/data_mining": "data mining",
+      "https://cso.kmi.open.ac.uk/topics/c-means": "c-means",
+      "https://cso.kmi.open.ac.uk/topics/clustering_techniques": "clustering techniques",
+      "https://cso.kmi.open.ac.uk/topics/data_points": "data points",
+      "https://cso.kmi.open.ac.uk/topics/fcm": "fcm",
+      "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means": "fuzzy c-means",
+      "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering": "fuzzy c-means clustering",
+      "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering": "fuzzy c means clustering",
+      "https://cso.kmi.open.ac.uk/topics/fuzzy_clustering": "fuzzy clustering",
+      "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor": "k-nearest neighbor",
+      "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors": "k-nearest neighbors",
+      "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor": "k nearest neighbor",
+      "https://cso.kmi.open.ac.uk/topics/knn": "knn",
+      "https://cso.kmi.open.ac.uk/topics/nearest_neighbors": "nearest neighbors",
+      "https://cso.kmi.open.ac.uk/topics/apriori": "apriori",
+      "https://cso.kmi.open.ac.uk/topics/frequent_itemset": "frequent itemset",
+      "https://cso.kmi.open.ac.uk/topics/frequent_itemset_mining": "frequent itemset mining",
+      "https://cso.kmi.open.ac.uk/topics/frequent_itemsets": "frequent itemsets",
+      "https://cso.kmi.open.ac.uk/topics/rule_mining": "rule mining",
+      "https://cso.kmi.open.ac.uk/topics/2-d_model": "2-d model",
+      "https://cso.kmi.open.ac.uk/topics/frequent_pattern": "frequent pattern",
+      "https://cso.kmi.open.ac.uk/topics/frequent_pattern_mining": "frequent pattern mining",
+      "https://cso.kmi.open.ac.uk/topics/frequent_patterns": "frequent patterns",
+      "https://cso.kmi.open.ac.uk/topics/spectral_clustering": "spectral clustering",
+      "https://cso.kmi.open.ac.uk/topics/unsupervised_learning": "unsupervised learning",
+      "https://cso.kmi.open.ac.uk/topics/agglomerative_hierarchical_clustering": "agglomerative hierarchical clustering",
+      "https://cso.kmi.open.ac.uk/topics/clustering_data": "clustering data",
+      "https://cso.kmi.open.ac.uk/topics/data_clustering": "data clustering",
+      "https://cso.kmi.open.ac.uk/topics/k-means": "k-means",
+      "https://cso.kmi.open.ac.uk/topics/k-means_algorithm": "k-means algorithm",
+      "https://cso.kmi.open.ac.uk/topics/k-means_clustering": "k-means clustering",
+      "https://cso.kmi.open.ac.uk/topics/hierarchical_clustering": "hierarchical clustering",
+      "https://cso.kmi.open.ac.uk/topics/spatial_clustering": "spatial clustering"
+    },
+    "keyword_weights": {
+      "agglomerative": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.3187779906654529
+      },
+      "algorithm": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.1035849348353059
+      },
+      "apriori": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.2723392975958174
+      },
+      "asosiasi": {
+        "base_count": 1,
+        "additional_count": 0,
+        "before": 1.0498221244986776,
+        "after": 0.09543837495442524
+      },
+      "association": {
+        "base_count": 0,
+        "additional_count": 2,
+        "before": null,
+        "after": 0.15344910368991435
+      },
+      "clustering": {
+        "base_count": 0,
+        "additional_count": 11,
+        "before": null,
+        "after": 1.7147984280919266
+      },
+      "data": {
+        "base_count": 1,
+        "additional_count": 4,
+        "before": 0.0,
+        "after": 0.0
+      },
+      "fcm": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.41865183508982656
+      },
+      "frequent": {
+        "base_count": 0,
+        "additional_count": 6,
+        "before": null,
+        "after": 1.634035785574904
+      },
+      "fuzzy": {
+        "base_count": 0,
+        "additional_count": 4,
+        "before": null,
+        "after": 0.714950129590121
+      },
+      "hierarchical": {
+        "base_count": 0,
+        "additional_count": 2,
+        "before": null,
+        "after": 0.4592233898742283
+      },
+      "itemset": {
+        "base_count": 0,
+        "additional_count": 2,
+        "before": null,
+        "after": 0.5852501499760365
+      },
+      "itemsets": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.41865183508982656
+      },
+      "k": {
+        "base_count": 0,
+        "additional_count": 6,
+        "before": null,
+        "after": 0.0635638997759736
+      },
+      "klasterisasi": {
+        "base_count": 1,
+        "additional_count": 0,
+        "before": 2.302585092994046,
+        "after": 0.20932591754491328
+      },
+      "knn": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.18547462077514135
+      },
+      "learning": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.06863841675254843
+      },
+      "means": {
+        "base_count": 0,
+        "additional_count": 7,
+        "before": null,
+        "after": 1.1661882042034701
+      },
+      "mining": {
+        "base_count": 0,
+        "additional_count": 5,
+        "before": null,
+        "after": 0.46438693069635506
+      },
+      "model": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.003711090410932291
+      },
+      "nearest": {
+        "base_count": 0,
+        "additional_count": 4,
+        "before": null,
+        "after": 0.644347942520682
+      },
+      "neighbor": {
+        "base_count": 0,
+        "additional_count": 2,
+        "before": null,
+        "after": 0.3574750647950605
+      },
+      "neighbors": {
+        "base_count": 0,
+        "additional_count": 2,
+        "before": null,
+        "after": 0.4592233898742283
+      },
+      "pattern": {
+        "base_count": 0,
+        "additional_count": 2,
+        "before": null,
+        "after": 0.41865183508982656
+      },
+      "patterns": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.2723392975958174
+      },
+      "points": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.25576461061454875
+      },
+      "rule": {
+        "base_count": 0,
+        "additional_count": 3,
+        "before": null,
+        "after": 0.6888350848113424
+      },
+      "spatial": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.3187779906654529
+      },
+      "spectral": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.41865183508982656
+      },
+      "techniques": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.19275123056364465
+      },
+      "unsupervised": {
+        "base_count": 0,
+        "additional_count": 1,
+        "before": null,
+        "after": 0.17873753239753026
+      }
+    },
+    "semantic_weights_of_added_uris": {
+      "https://cso.kmi.open.ac.uk/topics/2-d_model": 0.0408219945202552,
+      "https://cso.kmi.open.ac.uk/topics/agglomerative_hierarchical_clustering": 3.506557897319982,
+      "https://cso.kmi.open.ac.uk/topics/apriori": 2.995732273553991,
+      "https://cso.kmi.open.ac.uk/topics/association_rule": 3.506557897319982,
+      "https://cso.kmi.open.ac.uk/topics/association_rule_mining": 3.506557897319982,
+      "https://cso.kmi.open.ac.uk/topics/c-means": 2.8134107167600364,
+      "https://cso.kmi.open.ac.uk/topics/clustering_data": 2.995732273553991,
+      "https://cso.kmi.open.ac.uk/topics/clustering_techniques": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/data_clustering": 3.2188758248682006,
+      "https://cso.kmi.open.ac.uk/topics/data_mining": 1.2039728043259361,
+      "https://cso.kmi.open.ac.uk/topics/data_points": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/fcm": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/frequent_itemset": 3.506557897319982,
+      "https://cso.kmi.open.ac.uk/topics/frequent_itemset_mining": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/frequent_itemsets": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/frequent_pattern": 3.912023005428146,
+      "https://cso.kmi.open.ac.uk/topics/frequent_pattern_mining": 3.912023005428146,
+      "https://cso.kmi.open.ac.uk/topics/frequent_patterns": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means": 3.912023005428146,
+      "https://cso.kmi.open.ac.uk/topics/fuzzy_c-means_clustering": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/fuzzy_c_means_clustering": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/fuzzy_clustering": 3.912023005428146,
+      "https://cso.kmi.open.ac.uk/topics/hierarchical_clustering": 2.995732273553991,
+      "https://cso.kmi.open.ac.uk/topics/k-means": 1.8971199848858813,
+      "https://cso.kmi.open.ac.uk/topics/k-means_algorithm": 3.506557897319982,
+      "https://cso.kmi.open.ac.uk/topics/k-means_clustering": 2.5257286443082556,
+      "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbor": 2.120263536200091,
+      "https://cso.kmi.open.ac.uk/topics/k-nearest_neighbors": 2.659260036932778,
+      "https://cso.kmi.open.ac.uk/topics/k_nearest_neighbor": 2.120263536200091,
+      "https://cso.kmi.open.ac.uk/topics/knn": 2.0402208285265546,
+      "https://cso.kmi.open.ac.uk/topics/nearest_neighbors": 3.912023005428146,
+      "https://cso.kmi.open.ac.uk/topics/rule_mining": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/spatial_clustering": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/spectral_clustering": 4.605170185988092,
+      "https://cso.kmi.open.ac.uk/topics/unsupervised_learning": 2.120263536200091
+    }
+  },
+  "validation_threshold": 0.0,
+  "validation_parameters": {
+    "feedback_docs": 10,
+    "top_k": 10,
+    "min_support": "0.20",
+    "min_confidence": "0.10",
+    "max_itemset_size": null,
+    "max_ontology_topics": null,
+    "semantic_weight": 0.5
+  },
+  "evaluation_parameters": {
+    "D01": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    },
+    "D02": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    },
+    "D03": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    },
+    "D04": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    },
+    "D05": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    },
+    "D06": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    },
+    "D07": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    },
+    "D08": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    },
+    "D09": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    },
+    "D10": {
+      "feedback_docs": 10,
+      "top_k": 10,
+      "min_support": "0.20",
+      "min_confidence": "0.10",
+      "max_itemset_size": null,
+      "semantic_weight": 0.5,
+      "min_similarity": 0.1,
+      "max_ontology_topics": null,
+      "similarity_method": "branch_similarity"
+    }
+  },
+  "paper_rows": {
+    "D01": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 15,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 15,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 15,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      }
+    },
+    "D02": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 14,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1": 0.8333333333333333
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 14,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1": 0.8333333333333333
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 14,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1": 0.8333333333333333
+      }
+    },
+    "D03": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 13,
+        "relevant_retrieved": 3,
+        "tp": 3,
+        "fp": 7,
+        "fn": 10,
+        "precision": 0.3,
+        "recall": 0.23076923076923078,
+        "f1": 0.2608695652173913
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 13,
+        "relevant_retrieved": 3,
+        "tp": 3,
+        "fp": 7,
+        "fn": 10,
+        "precision": 0.3,
+        "recall": 0.23076923076923078,
+        "f1": 0.2608695652173913
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 13,
+        "relevant_retrieved": 4,
+        "tp": 4,
+        "fp": 6,
+        "fn": 9,
+        "precision": 0.4,
+        "recall": 0.3076923076923077,
+        "f1": 0.34782608695652173
+      }
+    },
+    "D04": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 12,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 12,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 12,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      }
+    },
+    "D05": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 19,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1.0,
+        "recall": 0.5263157894736842,
+        "f1": 0.6896551724137931
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 19,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1.0,
+        "recall": 0.5263157894736842,
+        "f1": 0.6896551724137931
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 19,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1.0,
+        "recall": 0.5263157894736842,
+        "f1": 0.6896551724137931
+      }
+    },
+    "D06": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 13,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.7692307692307693,
+        "f1": 0.8695652173913044
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 13,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.7692307692307693,
+        "f1": 0.8695652173913044
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 13,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.7692307692307693,
+        "f1": 0.8695652173913044
+      }
+    },
+    "D07": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 10,
+        "relevant_retrieved": 7,
+        "tp": 7,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.7,
+        "recall": 0.7,
+        "f1": 0.7
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 10,
+        "relevant_retrieved": 7,
+        "tp": 7,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.7,
+        "recall": 0.7,
+        "f1": 0.7
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 10,
+        "relevant_retrieved": 7,
+        "tp": 7,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.7,
+        "recall": 0.7,
+        "f1": 0.7
+      }
+    },
+    "D08": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 17,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 7,
+        "precision": 1.0,
+        "recall": 0.5882352941176471,
+        "f1": 0.7407407407407407
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 17,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 7,
+        "precision": 1.0,
+        "recall": 0.5882352941176471,
+        "f1": 0.7407407407407407
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 17,
+        "relevant_retrieved": 7,
+        "tp": 7,
+        "fp": 3,
+        "fn": 10,
+        "precision": 0.7,
+        "recall": 0.4117647058823529,
+        "f1": 0.5185185185185185
+      }
+    },
+    "D09": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 16,
+        "relevant_retrieved": 9,
+        "tp": 9,
+        "fp": 1,
+        "fn": 7,
+        "precision": 0.9,
+        "recall": 0.5625,
+        "f1": 0.6923076923076923
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 16,
+        "relevant_retrieved": 9,
+        "tp": 9,
+        "fp": 1,
+        "fn": 7,
+        "precision": 0.9,
+        "recall": 0.5625,
+        "f1": 0.6923076923076923
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 16,
+        "relevant_retrieved": 8,
+        "tp": 8,
+        "fp": 2,
+        "fn": 8,
+        "precision": 0.8,
+        "recall": 0.5,
+        "f1": 0.6153846153846154
+      }
+    },
+    "D10": {
+      "initial": {
+        "retrieved": 10,
+        "relevant": 11,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523
+      },
+      "ar": {
+        "retrieved": 10,
+        "relevant": 11,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523
+      },
+      "ar_ontology": {
+        "retrieved": 10,
+        "relevant": 11,
+        "relevant_retrieved": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523
+      }
+    }
+  },
+  "paper_macro": {
+    "initial": {
+      "precision": 0.89,
+      "recall": 0.6500427706967955,
+      "f1": 0.7447943582876116
+    },
+    "ar": {
+      "precision": 0.89,
+      "recall": 0.6500427706967955,
+      "f1": 0.7447943582876116
+    },
+    "ar_ontology": {
+      "precision": 0.86,
+      "recall": 0.6338380195655737,
+      "f1": 0.7235754805469948
+    }
+  },
+  "support_and_replacements": {
+    "D01": {
+      "transactions": 10263,
+      "distinct_transactions": 6858,
+      "saved_transactions": 5132,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 2053,
+      "leading_items": [
+        [
+          "data",
+          1902
+        ],
+        [
+          "suhanah",
+          806
+        ],
+        [
+          "university",
+          806
+        ],
+        [
+          "algoritma",
+          756
+        ],
+        [
+          "model",
+          733
+        ],
+        [
+          "klasifikasi",
+          692
+        ],
+        [
+          "tf",
+          561
+        ],
+        [
+          "idf",
+          554
+        ]
+      ],
+      "max_item_support": 0.1853259280912014,
+      "query_item_counts": {
+        "algoritma": 756,
+        "naive bayes": 533
+      },
+      "removed": {
+        "2211500331-Full Text.txt": true
+      },
+      "added": {
+        "2211501073-Full Text.txt": true
+      }
+    },
+    "D02": {
+      "transactions": 10943,
+      "distinct_transactions": 7293,
+      "saved_transactions": 5290,
+      "frequent_itemsets": 1,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 2189,
+      "leading_items": [
+        [
+          "data",
+          2260
+        ],
+        [
+          "suhanah",
+          932
+        ],
+        [
+          "university",
+          932
+        ],
+        [
+          "algoritma",
+          795
+        ],
+        [
+          "sentimen",
+          778
+        ],
+        [
+          "model",
+          769
+        ],
+        [
+          "klasifikasi",
+          682
+        ],
+        [
+          "sistem",
+          641
+        ]
+      ],
+      "max_item_support": 0.2065247189984465,
+      "query_item_counts": {
+        "analisis sentimen": 610
+      },
+      "removed": {
+        "2111500399-Full Text.txt": true,
+        "2211500331-Full Text.txt": true
+      },
+      "added": {
+        "1911502373-Full Text.txt": true,
+        "2212501163-Full Text.txt": true
+      }
+    },
+    "D03": {
+      "transactions": 11424,
+      "distinct_transactions": 7899,
+      "saved_transactions": 5415,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 2285,
+      "leading_items": [
+        [
+          "data",
+          2172
+        ],
+        [
+          "suhanah",
+          974
+        ],
+        [
+          "university",
+          974
+        ],
+        [
+          "klasifikasi",
+          873
+        ],
+        [
+          "model",
+          873
+        ],
+        [
+          "algoritma",
+          872
+        ],
+        [
+          "sistem",
+          857
+        ],
+        [
+          "sentimen",
+          586
+        ]
+      ],
+      "max_item_support": 0.19012605042016806,
+      "query_item_counts": {
+        "deteksi": 262,
+        "klasifikasi": 873
+      },
+      "removed": {
+        "2011520166-Full Text.txt": true,
+        "2111501702-Full Text.txt": false
+      },
+      "added": {
+        "1911502373-Full Text.txt": true,
+        "2112501263-ft.txt": true
+      }
+    },
+    "D04": {
+      "transactions": 9566,
+      "distinct_transactions": 6785,
+      "saved_transactions": 4795,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 1914,
+      "leading_items": [
+        [
+          "data",
+          1602
+        ],
+        [
+          "sistem",
+          1517
+        ],
+        [
+          "file",
+          1331
+        ],
+        [
+          "enkripsi",
+          1041
+        ],
+        [
+          "suhanah",
+          831
+        ],
+        [
+          "university",
+          831
+        ],
+        [
+          "aes",
+          825
+        ],
+        [
+          "dekripsi",
+          802
+        ]
+      ],
+      "max_item_support": 0.1674681162450345,
+      "query_item_counts": {
+        "enkripsi aes": 121
+      },
+      "removed": {
+        "2111510109-Full Text.txt": true
+      },
+      "added": {
+        "2111530073-Full Text.txt": true
+      }
+    },
+    "D05": {
+      "transactions": 9116,
+      "distinct_transactions": 6527,
+      "saved_transactions": 4432,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 1824,
+      "leading_items": [
+        [
+          "data",
+          1677
+        ],
+        [
+          "sistem",
+          1265
+        ],
+        [
+          "enkripsi",
+          1106
+        ],
+        [
+          "file",
+          1012
+        ],
+        [
+          "dekripsi",
+          924
+        ],
+        [
+          "algoritma",
+          920
+        ],
+        [
+          "university",
+          813
+        ],
+        [
+          "suhanah",
+          811
+        ]
+      ],
+      "max_item_support": 0.18396226415094338,
+      "query_item_counts": {
+        "keamanan data": 206,
+        "kriptografi": 591
+      },
+      "removed": {
+        "2011520075-Full Text.txt": true,
+        "2011520273-Full Text.txt": true,
+        "2111500282-Full Text.txt": true
+      },
+      "added": {
+        "2011530066-Full Text.txt": true,
+        "2111510448-Full Text.txt": true,
+        "2211500810-Full Text.txt": true
+      }
+    },
+    "D06": {
+      "transactions": 9454,
+      "distinct_transactions": 7088,
+      "saved_transactions": 4088,
+      "frequent_itemsets": 1,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 1891,
+      "leading_items": [
+        [
+          "data",
+          2199
+        ],
+        [
+          "nilai",
+          795
+        ],
+        [
+          "algoritma",
+          794
+        ],
+        [
+          "klaster",
+          665
+        ],
+        [
+          "sistem",
+          481
+        ],
+        [
+          "transaksi",
+          455
+        ],
+        [
+          "analisis",
+          453
+        ],
+        [
+          "university",
+          426
+        ]
+      ],
+      "max_item_support": 0.23259995768986672,
+      "query_item_counts": {
+        "asosiasi data": 3,
+        "klasterisasi": 308
+      },
+      "removed": {
+        "2112501412-ft.txt": true
+      },
+      "added": {
+        "2211501115-Full Text.txt": true
+      }
+    },
+    "D07": {
+      "transactions": 13060,
+      "distinct_transactions": 9168,
+      "saved_transactions": 6492,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 2612,
+      "leading_items": [
+        [
+          "sistem",
+          2328
+        ],
+        [
+          "data",
+          1384
+        ],
+        [
+          "pelanggan",
+          1100
+        ],
+        [
+          "produk",
+          989
+        ],
+        [
+          "university",
+          866
+        ],
+        [
+          "suhanah",
+          865
+        ],
+        [
+          "admin",
+          785
+        ],
+        [
+          "informasi",
+          669
+        ]
+      ],
+      "max_item_support": 0.1782542113323124,
+      "query_item_counts": {
+        "laravel": 149
+      },
+      "removed": {},
+      "added": {}
+    },
+    "D08": {
+      "transactions": 8917,
+      "distinct_transactions": 6367,
+      "saved_transactions": 3957,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 1784,
+      "leading_items": [
+        [
+          "sistem",
+          1339
+        ],
+        [
+          "produk",
+          1115
+        ],
+        [
+          "pelanggan",
+          1057
+        ],
+        [
+          "toko",
+          694
+        ],
+        [
+          "admin",
+          676
+        ],
+        [
+          "commerce",
+          646
+        ],
+        [
+          "informasi",
+          557
+        ],
+        [
+          "website",
+          538
+        ]
+      ],
+      "max_item_support": 0.1501626107435236,
+      "query_item_counts": {
+        "content management system": 180
+      },
+      "removed": {
+        "2112501461-ft.txt": true,
+        "2112520040-ft.txt": true,
+        "2212500041-Full Text.txt": true,
+        "2212501023-Full Text.txt": true
+      },
+      "added": {
+        "2111501140-Full Text.txt": false,
+        "2112510090-ft.txt": false,
+        "2112510538-Full Text.txt": true,
+        "2212501510-Full Text.txt": false
+      }
+    },
+    "D09": {
+      "transactions": 12470,
+      "distinct_transactions": 8410,
+      "saved_transactions": 6511,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 2494,
+      "leading_items": [
+        [
+          "sistem",
+          1990
+        ],
+        [
+          "data",
+          1389
+        ],
+        [
+          "pelanggan",
+          971
+        ],
+        [
+          "admin",
+          794
+        ],
+        [
+          "university",
+          789
+        ],
+        [
+          "suhanah",
+          786
+        ],
+        [
+          "rancangan",
+          772
+        ],
+        [
+          "layar",
+          689
+        ]
+      ],
+      "max_item_support": 0.1595829991980754,
+      "query_item_counts": {
+        "aplikasi penjualan": 2,
+        "crm": 372
+      },
+      "removed": {
+        "2112501107-ft.txt": true,
+        "2212500579-Full Text.txt": true
+      },
+      "added": {
+        "2012500050-Full Text.txt": true,
+        "2112520040-ft.txt": false
+      }
+    },
+    "D10": {
+      "transactions": 13817,
+      "distinct_transactions": 9313,
+      "saved_transactions": 7036,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "saved_rules": 0,
+      "rules_match": true,
+      "threshold_count": 2764,
+      "leading_items": [
+        [
+          "data",
+          1806
+        ],
+        [
+          "sistem",
+          1579
+        ],
+        [
+          "kriteria",
+          1564
+        ],
+        [
+          "nilai",
+          1001
+        ],
+        [
+          "karyawan",
+          822
+        ],
+        [
+          "penilaian",
+          801
+        ],
+        [
+          "keputusan",
+          718
+        ],
+        [
+          "perhitungan",
+          715
+        ]
+      ],
+      "max_item_support": 0.1307085474415575,
+      "query_item_counts": {
+        "bundling": 21,
+        "sistem penunjang keputusan": 247
+      },
+      "removed": {},
+      "added": {}
+    }
+  }
+}
