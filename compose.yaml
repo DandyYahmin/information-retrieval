@@ -1,0 +1,29 @@
+name: icetisi-2027
+
+services:
+  preprocess:
+    build: .
+    volumes:
+      - type: bind
+        source: ./data/raw
+        target: /app/data/raw
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./data/processed
+        target: /app/data/processed
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./data/ontology
+        target: /app/data/ontology
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./data/evaluation
+        target: /app/data/evaluation
+        read_only: true
+        bind:
+          create_host_path: false

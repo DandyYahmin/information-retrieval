@@ -1,0 +1,8 @@
+.git
+.venv
+**/__pycache__
+data/*
+!data/stopwords-id.txt
+!data/stopwords-id.LICENSE
+tools/
+docs/
