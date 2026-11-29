@@ -1,0 +1,41 @@
+alias	topic
+basis data	https://cso.kmi.open.ac.uk/topics/database
+jaringan komputer	https://cso.kmi.open.ac.uk/topics/computer_network
+sistem operasi	https://cso.kmi.open.ac.uk/topics/operating_system
+kecerdasan buatan	https://cso.kmi.open.ac.uk/topics/artificial_intelligence
+rekayasa perangkat lunak	https://cso.kmi.open.ac.uk/topics/software_engineering
+penambangan data	https://cso.kmi.open.ac.uk/topics/data_mining
+network	https://cso.kmi.open.ac.uk/topics/computer_network
+protocol	https://cso.kmi.open.ac.uk/topics/network_protocols
+aes	https://cso.kmi.open.ac.uk/topics/advanced_encryption_standard_%28aes%29
+rest api	https://cso.kmi.open.ac.uk/topics/representational_state_transfer
+restful api	https://cso.kmi.open.ac.uk/topics/representational_state_transfer
+pemodelan topik	https://cso.kmi.open.ac.uk/topics/topic_model
+topic modeling	https://cso.kmi.open.ac.uk/topics/topic_model
+topic modelling	https://cso.kmi.open.ac.uk/topics/topic_model
+agglomerative clustering	https://cso.kmi.open.ac.uk/topics/agglomerative_hierarchical_clustering
+klasterisasi aglomeratif	https://cso.kmi.open.ac.uk/topics/agglomerative_hierarchical_clustering
+steganografi	https://cso.kmi.open.ac.uk/topics/steganography
+crm	https://cso.kmi.open.ac.uk/topics/customer_relationship_management
+manajemen hubungan pelanggan	https://cso.kmi.open.ac.uk/topics/customer_relationship_management
+pembelajaran mesin	https://cso.kmi.open.ac.uk/topics/machine_learning
+pembelajaran mendalam	https://cso.kmi.open.ac.uk/topics/deep_learning
+pemrosesan bahasa alami	https://cso.kmi.open.ac.uk/topics/natural_language_processing
+pengolahan bahasa alami	https://cso.kmi.open.ac.uk/topics/natural_language_processing
+analisis sentimen	https://cso.kmi.open.ac.uk/topics/sentiment_analysis
+sistem pendukung keputusan	https://cso.kmi.open.ac.uk/topics/decision_support_systems
+sistem penunjang keputusan	https://cso.kmi.open.ac.uk/topics/decision_support_systems
+enkripsi	https://cso.kmi.open.ac.uk/topics/encryption
+enkripsi aes	https://cso.kmi.open.ac.uk/topics/advanced_encryption_standard_%28aes%29
+kriptografi	https://cso.kmi.open.ac.uk/topics/cryptography
+keamanan data	https://cso.kmi.open.ac.uk/topics/data_security
+klasifikasi	https://cso.kmi.open.ac.uk/topics/classification
+sistem cerdas	https://cso.kmi.open.ac.uk/topics/intelligent_systems
+klasterisasi	https://cso.kmi.open.ac.uk/topics/clustering
+asosiasi data	https://cso.kmi.open.ac.uk/topics/association_rules
+aturan asosiasi	https://cso.kmi.open.ac.uk/topics/association_rules
+sistem rekomendasi	https://cso.kmi.open.ac.uk/topics/recommender_systems
+rekomendasi	https://cso.kmi.open.ac.uk/topics/recommender_systems
+penjualan	https://cso.kmi.open.ac.uk/topics/e-commerce
+aplikasi penjualan	https://cso.kmi.open.ac.uk/topics/e-commerce
+sistem manajemen konten	https://cso.kmi.open.ac.uk/topics/content_management_systems

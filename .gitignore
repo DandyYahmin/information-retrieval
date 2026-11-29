@@ -6,6 +6,6 @@ __pycache__/
 !/data/raw/AGENTS.md
 /data/processed/*
 !/data/processed/AGENTS.md
-/data/ontology/*
-!/data/ontology/AGENTS.md
-!/data/ontology/aliases-id.tsv
+# /data/ontology/*
+# !/data/ontology/AGENTS.md
+# !/data/ontology/aliases-id.tsv
